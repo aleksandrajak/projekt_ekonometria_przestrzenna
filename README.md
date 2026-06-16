@@ -1,0 +1,1 @@
+# projekt_ekonometria_przestrzenna
